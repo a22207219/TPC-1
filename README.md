@@ -2,7 +2,7 @@
 
 Sistemas Operativos 2026/27 — Carlos Centeio (a22207219)
 
-Repositório previsto: https://github.com/a22207219/TPC-2 (por criar/publicar e convidar os docentes).
+Repositório previsto: https://github.com/a22207219/TPC-1 (por criar/publicar e convidar os docentes).
 
 ## Compilar e executar no Linux / DOLOS (CLion)
 
